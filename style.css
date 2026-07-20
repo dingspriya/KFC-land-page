@@ -1,0 +1,445 @@
+.body{
+    background-color:white;
+    background-repeat: repeat-y;
+    background-position-x: none;
+
+}
+
+.body img{
+    width: 50px;
+    height:50px;
+    position: relative;
+    left:20px;
+    top:20px;
+}
+.body h1{
+    color: rgb(149, 88, 88);
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 50px;
+    position: relative;
+    left:60px;
+    bottom:70px;
+}
+.body h3{
+    font-family:monospace;
+    font-size: 15px;
+    position: relative;
+    left:60px;
+    bottom:120px;
+}
+.body h4{
+    color: rgb(22, 23, 24);
+    width: 70px;
+    border:2px solid ;
+    background-color: rgb(125, 81, 81);
+    text-align: center;
+    margin:5px;
+    padding: 5px;
+    border-radius: 5px;
+    position: relative;
+    left:1030px;
+    bottom:180px;
+}
+
+.btn{
+    position: relative;
+    left:480px; 
+    bottom:230px;
+}
+.btn:hover{
+    border:none;
+    color: rgb(187, 92, 92);
+
+}
+.sub-body input{
+    border:1px solid;
+    border-radius: 5px;
+     position: relative;
+     left:470px; 
+     right:100px;
+     bottom:230px;
+    
+
+ }
+.sub-body img{
+    width: 30px;
+    height: 30px;
+    position:absolute;
+    bottom: 400px;
+    left:450px;
+}
+
+.cls{
+    background-color: rgb(147, 96, 96);
+    align-items: center;
+    width: 100%;
+    height: 550px;
+    border: 10px solid black;
+    position: relative;
+    bottom:160px;
+    margin:10px;
+}
+.cls1 h3{
+    font-size: 25px;
+    font-family:'Times New Roman', Times, serif;
+    position: relative;
+    top:20px;
+    left:140px;
+}
+.cls1 p{
+    width: 570px;
+    position: relative;
+    top:30px;
+    left:30px;
+    word-spacing: 3px;
+    line-break: 1px;
+    font-size: 18px;
+}
+.cls2 h3{
+    font-size: 25px;
+    font-family:'Times New Roman', Times, serif;
+    position: relative;
+    left:100px;
+    top:50px;
+}
+.cls2 p{
+    width: 570px;
+    position: relative;
+    top:50px;
+    left:30px;
+    word-spacing: 3px;
+    line-break: 1px;
+    font-size: 18px;
+}
+.cls3 h3{
+    font-size: 25px;
+    font-family:'Times New Roman', Times, serif;
+    position: relative;
+    left:820px;
+    bottom:430px;
+}
+ 
+.cls3 p{
+    width: 570px;
+    position: relative;
+    left:650px;
+    bottom:420px;
+    word-spacing: 3px;
+    line-break: 1px;
+    font-size: 18px;
+}
+
+.cls4 h3{
+    font-size: 25px;
+    font-family:'Times New Roman', Times, serif;
+    position: relative;
+    left:820px;
+    bottom:410px;
+}
+
+.cls4 p{
+    width: 570px;
+    position: relative;
+    left:650px;
+    bottom:400px;
+    word-spacing: 3px;
+    line-break: 1px;
+    font-size: 
+}
+.A img{
+    width: 200px;
+    height: 200px;
+    border:2px solid rgb(18, 16, 16);
+    box-shadow: 0px 2px 3px 3px black;
+    border-radius: 5px;
+    position:absolute;
+    top:780px;
+    left:70px;
+    
+}
+.A button{
+    width: 70px;
+    color: white;
+    background-color: rgb(171, 74, 74);
+    border:2px solid black;
+    border-radius: 5px;
+    position:absolute;
+    top:1020px;
+    left:140px;
+
+}
+.A button:hover{
+    color: black;
+}
+.B img{
+    width: 200px;
+    height: 200px;
+    border:2px solid rgb(18, 16, 16);
+    box-shadow: 0px 2px 3px 3px black;
+    border-radius: 5px;
+    position:absolute;
+    top:780px;
+    left:370px; 
+     
+}
+.B button{
+    width: 70px;
+    color: white;
+    background-color: rgb(171, 74, 74);
+    border:2px solid black;
+    border-radius: 5px;
+    position:absolute;
+    top:1020px;
+    left:440px;
+}
+.B button:hover{
+    color: black;
+}
+.C img{
+    width: 200px;
+    height: 200px;
+    border:2px solid rgb(18, 16, 16);
+    box-shadow: 0px 2px 3px 3px black;
+    border-radius: 5px;
+    position:absolute;
+    top:780px;
+    left:670px;  
+     
+}
+.C button{
+    width: 70px;
+    color: white;
+    background-color: rgb(171, 74, 74);
+    border:2px solid black;
+    border-radius: 5px;
+    position:absolute;
+    top:1020px;
+    left:740px;
+
+}
+.C button:hover{
+    color: black;
+}
+.D img{
+    width: 200px;
+    height: 200px;
+    border:2px solid rgb(18, 16, 16);
+    box-shadow: 0px 2px 3px 3px black;
+    border-radius: 5px;
+    position:absolute;
+    top:780px;
+    left:970px;  
+     
+}
+.D button{
+    width: 70px;
+    color: white;
+    background-color: rgb(171, 74, 74);
+    border:2px solid black;
+    border-radius: 5px;
+    position:absolute;
+    top:1020px;
+    left:1030px;
+
+}
+.D button:hover{
+    color: black;
+}
+.E img{
+    width: 200px;
+    height: 200px;
+    border:2px solid rgb(18, 16, 16);
+    box-shadow: 0px 2px 3px 3px black;
+    border-radius: 5px;
+    position:absolute;
+    top:1100px;
+    left:70px;  
+     
+}
+.E button{
+    width: 70px;
+    color: white;
+    background-color: rgb(171, 74, 74);
+    border:2px solid black;
+    border-radius: 5px;
+    position:absolute;
+    top:1350px;
+    left:440px;
+
+}
+.E button:hover{
+    color: black;
+
+}
+.F img{
+    width: 200px;
+    height: 200px;
+    border:2px solid rgb(18, 16, 16);
+    box-shadow: 0px 2px 3px 3px black;
+    border-radius: 5px;
+    position:absolute;
+    top:1100px;
+    left:370px;  
+     
+}
+.F button{
+    width: 70px;
+    color: white;
+    background-color: rgb(171, 74, 74);
+    border:2px solid black;
+    border-radius: 5px;
+    position:absolute;
+    top:1350px;
+    left:140px;
+
+}
+.F button:hover{
+    color: black;
+}
+.G img{
+    width: 200px;
+    height: 200px;
+    border:2px solid rgb(18, 16, 16);
+    box-shadow: 0px 2px 3px 3px black;
+    border-radius: 5px;
+    position:absolute;
+    top:1100px;
+    left:670px;  
+     
+}
+.G button{
+    width: 70px;
+    color: white;
+    background-color: rgb(171, 74, 74);
+    border:2px solid black;
+    border-radius: 5px;
+    position:absolute;
+    top:1350px;
+    left:740px;
+
+}
+.G button:hover{
+    color: black;
+}
+
+.H img{
+    width: 200px;
+    height: 200px;
+    border:2px solid rgb(18, 16, 16);
+    box-shadow: 0px 2px 3px 3px black;
+    border-radius: 5px;
+    position:absolute;
+    top:1100px;
+    left:970px;  
+    
+     
+}
+.H button{
+    width: 70px;
+    color: white;
+    background-color: rgb(171, 74, 74);
+    border:2px solid black;
+    border-radius: 5px;
+    position:absolute;
+    top:1350px;
+    left:1040px;
+}
+.H button:hover{
+    color: black;
+}
+
+.more button{
+    height: 40px;
+    width: 70px;
+    color: white;
+    background-color: black;
+    border:2px solid;
+    border-radius: 5px;
+    position:absolute;
+    top:1400px;
+    left:1150px;
+
+}
+
+.last{
+    width: 100%;
+    height: 400px;
+    background-color: black;
+    position:relative;
+    top:600px;
+    float: left;
+    color: white;
+
+}
+.company h3{
+    position: relative;
+    top:20px;
+    left:80px;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+.company ul{
+    list-style: none;
+    word-spacing:1px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 13px;
+    position:relative;
+    top:70px;
+    left:50px;
+}
+.contact h3{ 
+    position: absolute;
+    top:30px;
+    left:300px;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+.contact ul{
+    list-style: none;
+    word-spacing:1px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 13px;
+    position:absolute;
+    top:130px;
+    left:250px; 
+}
+.legal h3{
+    position: absolute;
+    top:30px;
+    left:530px;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+.legal ul{
+    list-style: none;
+    word-spacing:1px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 13px;
+    position:absolute;
+    left:470px;  
+    top:130px;
+}
+ .final{
+    color: white;
+    position:absolute;
+    left:870px;
+    bottom: 250px;
+ }
+ .final img{
+    width: 30px;
+    height: 30px;
+    position: relative;
+    left:70px;
+ }
+ .final button{
+    width: 90px;
+    height: 30px;
+    background-color: rgb(218, 211, 211);
+    color: rgb(36, 29, 29);
+    border: 2px solid rgb(242, 237, 237);
+    border-radius: 5px;
+    position: absolute;
+    top:200px;
+    left:70px;
+ }
+ 
